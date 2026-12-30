@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Swayam Gupta — AI Systems Engineer</title>
-<meta name="description" content="Swayam Gupta is an AI Systems Engineer building coding agents, RAG pipelines and offline-first full-stack products.">
+<meta name="description" content="Swayam Gupta is an AI engineer in Pune building production multi-agent systems, grounded RAG, FastAPI services and offline-first products.">
 <meta name="author" content="Swayam Gupta">
 <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)">
@@ -364,6 +364,31 @@
   .foot-links { display: flex; gap: 16px; }
   .foot-links a:hover { color: var(--text); }
 
+  /* Private badge */
+  .private {
+    display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border-radius: 8px;
+    border: 1px dashed var(--line-strong); font-size: 12.5px; color: var(--text-3); position: relative; z-index: 1;
+  }
+  .private svg { width: 13px; height: 13px; }
+  .mini .private { height: 24px; padding: 0 8px; font-size: 11.5px; }
+  .points code { font-family: 'Geist Mono', monospace; font-size: .9em; padding: 1px 5px; border-radius: 5px; background: var(--surface-2); }
+
+  /* Experience impact + roles */
+  .xp-main { min-width: 0; }
+  .co-note { margin-top: 14px !important; font-size: 14px; color: var(--text-2); line-height: 1.6; }
+  .co-note strong { color: var(--text); font-weight: 500; }
+  .impact { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; margin-bottom: 36px; }
+  .impact-cell { padding: 18px 20px; border-right: 1px solid var(--line); }
+  .impact-cell:last-child { border-right: 0; }
+  .impact-num { font-size: 1.7rem; font-weight: 600; letter-spacing: -0.03em; color: var(--accent); line-height: 1.1; }
+  .impact-label { margin-top: 6px; font-size: 12.5px; color: var(--text-3); line-height: 1.4; }
+  .role .points { margin-top: 12px; }
+  @media (max-width: 820px) {
+    .impact { grid-template-columns: 1fr 1fr; }
+    .impact-cell:nth-child(2) { border-right: 0; }
+    .impact-cell:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  }
+
   /* Reveal */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
   .reveal.in { opacity: 1; transform: none; }
@@ -427,6 +452,8 @@
   <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
   <symbol id="i-hash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 9h14M5 15h14M10 4 8 20m8-16-2 16"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
   <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
 </svg>
 
@@ -462,9 +489,9 @@
       <a href="#contact" class="status reveal"><span class="pulse" aria-hidden="true"></span>Open to opportunities</a>
       <h1 class="reveal">I build AI systems that <span class="serif">actually ship.</span></h1>
       <p class="hero-sub reveal">
-        Coding agents that test their own output, RAG pipelines you can measure, and offline-first
-        products real businesses run every day. I care about <strong>correctness</strong>, <strong>clear interfaces</strong>,
-        and software that keeps working when the network, the printer or the model doesn't.
+        AI engineer with <strong>14 months of production experience</strong> building multi-agent systems, grounded RAG
+        and the FastAPI services under them. I also ship offline-first products, agent tooling and verifiable automation,
+        and I care about software that keeps working when the network, the printer or the model doesn't.
       </p>
       <div class="cta-row reveal">
         <a href="#work" class="btn btn-primary">See selected work <svg><use href="#i-down"/></svg></a>
@@ -473,10 +500,10 @@
       </div>
 
       <div class="hero-meta reveal" role="list">
-        <div class="meta-cell" role="listitem"><div class="meta-label">Latest</div><div class="meta-value">AI Systems Eng. <span class="dim">· 1Gen</span></div></div>
-        <div class="meta-cell" role="listitem"><div class="meta-label">Focus</div><div class="meta-value">Agents · RAG · LLMOps</div></div>
-        <div class="meta-cell" role="listitem"><div class="meta-label">Languages</div><div class="meta-value">Python · TS · Go · R</div></div>
-        <div class="meta-cell" role="listitem"><div class="meta-label">Open source</div><div class="meta-value">20+ public repos</div></div>
+        <div class="meta-cell" role="listitem"><div class="meta-label">Latest</div><div class="meta-value">AI Systems Eng. <span class="dim">· 1GEN</span></div></div>
+        <div class="meta-cell" role="listitem"><div class="meta-label">Focus</div><div class="meta-value">Agents · RAG · Evals</div></div>
+        <div class="meta-cell" role="listitem"><div class="meta-label">Core stack</div><div class="meta-value">Python · FastAPI · TS</div></div>
+        <div class="meta-cell" role="listitem"><div class="meta-label">Based in</div><div class="meta-value">Pune <span class="dim">· remote-ready</span></div></div>
       </div>
     </div>
   </div>
@@ -493,14 +520,14 @@
           <button class="chip" aria-pressed="true" data-filter="all">All</button>
           <button class="chip" aria-pressed="false" data-filter="ai">AI & agents</button>
           <button class="chip" aria-pressed="false" data-filter="product">Products</button>
-          <button class="chip" aria-pressed="false" data-filter="desktop">Desktop</button>
-          <button class="chip" aria-pressed="false" data-filter="data">Data</button>
+          <button class="chip" aria-pressed="false" data-filter="apps">Desktop & mobile</button>
+          <button class="chip" aria-pressed="false" data-filter="data">Data & finance</button>
         </div>
       </div>
 
       <div class="featured">
         <!-- AutoCode -->
-        <article class="card feature wide reveal" data-tags="ai desktop" id="p-autocode">
+        <article class="card feature wide reveal" data-tags="ai apps" id="p-autocode">
           <div style="display:flex;flex-direction:column">
             <div class="proj-top">
               <span class="proj-kind">Multi-agent code generator</span>
@@ -509,7 +536,7 @@
             <h3>AutoCode</h3>
             <p class="tagline">An autonomous, self-verifying coding agent that runs on local or hosted models.</p>
             <ul class="points">
-              <li>Plans, writes, critiques, patches and <strong>runs the code in a closed loop</strong> until tests pass or a retry limit is hit.</li>
+              <li>Planner, generator, review coordinator, patch engine and validator <strong>run in a closed loop</strong> until the code passes, with memory of earlier failures.</li>
               <li><strong>Ten reviewer personas</strong> (security, performance, reliability, testing…) score every change against their own plan.</li>
               <li>Ships as a desktop app, a CLI, an <strong>MCP server</strong> for Claude Code / Cursor, and an <strong>A2A agent</strong> other agents can delegate to.</li>
               <li>Mix Ollama, vLLM, OpenAI, Anthropic, Gemini, OpenRouter and more per pipeline step.</li>
@@ -530,8 +557,28 @@
           </div>
         </article>
 
+        <!-- DemandOS -->
+        <article class="card feature reveal" data-tags="ai product">
+          <div class="proj-top">
+            <span class="proj-kind">Agentic B2B outreach</span>
+            <div class="proj-links">
+              <a href="https://demandos.up.railway.app/" target="_blank" rel="noopener"><svg><use href="#i-globe"/></svg>Live</a>
+              <span class="private" title="Source is in a private repository"><svg><use href="#i-lock"/></svg>Private</span>
+            </div>
+          </div>
+          <h3>DemandOS</h3>
+          <p class="tagline">Six LangChain agents turn a campaign brief into researched, qualified prospects and approved emails.</p>
+          <ul class="points">
+            <li><strong>LangGraph map/reduce</strong> with per-company fan-out, retries, Postgres checkpoints, resume and an exact LLM call cap.</li>
+            <li><strong>Provenance enforced</strong>: every fact must be verbatim on a page fetched in the same run; Postgres refuses cross-account citations.</li>
+            <li>13 deterministic email checks, prompt-injection screening, and <strong>human approval of a SHA-256-fingerprinted payload</strong> with kill switch and audit log.</li>
+            <li>Tools over MCP with a scope guard; crash-safe Gmail OAuth sending with bounce and unsubscribe handling.</li>
+          </ul>
+          <div class="tags"><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">React</span></div>
+        </article>
+
         <!-- Hisaab -->
-        <article class="card feature reveal" data-tags="product desktop">
+        <article class="card feature reveal" data-tags="product apps data">
           <div class="proj-top">
             <span class="proj-kind">Offline-first retail ERP</span>
             <div class="proj-links"><a href="https://github.com/SwayamGPT/Hisaab-ERP" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Code</a></div>
@@ -539,12 +586,48 @@
           <h3>Hisaab</h3>
           <p class="tagline">Billing, stock, money and GST for Indian shops: fast at the counter, honest in the books.</p>
           <ul class="points">
-            <li>Keyboard-first billing with up to 9 open bills, UPI / split / <em>udhaar</em>, barcode and weighing-scale support.</li>
-            <li><strong>Double-entry books in whole paise</strong>; every voucher balances, every bill saves completely or not at all.</li>
-            <li>Counters bill offline and sync later; printer and scale calls run with deadlines so <strong>the counter never freezes</strong>.</li>
-            <li>GSTR-1, GSTR-3B, e-Way Bill, e-Invoice and one-click Tally XML export.</li>
+            <li>Keyboard-first billing with up to 9 open bills, UPI / split / <em>udhaar</em>, barcodes and weighing scales.</li>
+            <li><strong>Double-entry books in whole paise</strong>; each bill is one atomic transaction, from SQLite running in a web worker.</li>
+            <li>A Tauri desktop app drives printers, scales and cash drawers with deadlines, so <strong>the counter never freezes</strong>; a Go sync server links counters and phones.</li>
+            <li>Vitest plus Playwright journeys; CI builds Windows, macOS and Android.</li>
           </ul>
-          <div class="tags"><span class="tag">Tauri</span><span class="tag">Rust</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Go</span><span class="tag">SQLite</span></div>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tauri</span><span class="tag">Rust</span><span class="tag">Go</span><span class="tag">SQLite</span></div>
+        </article>
+
+        <!-- Twisted Bliss -->
+        <article class="card feature reveal" data-tags="product">
+          <div class="proj-top">
+            <span class="proj-kind">E-commerce · live business</span>
+            <div class="proj-links">
+              <a href="https://twistedbliss.in" target="_blank" rel="noopener"><svg><use href="#i-globe"/></svg>Live</a>
+              <span class="private" title="Source is in a private repository"><svg><use href="#i-lock"/></svg>Private</span>
+            </div>
+          </div>
+          <h3>Twisted Bliss</h3>
+          <p class="tagline">Storefront and back office for a handmade crochet flowers and gifts brand.</p>
+          <ul class="points">
+            <li>Customer storefront with catalogue, wishlist, reviews, order tracking and <strong>Razorpay</strong> payments.</li>
+            <li>Back office for orders, inventory, crafters, market stalls, expenses, <strong>GST bills</strong> and an audit log.</li>
+            <li>A <strong>Chrome extension</strong> imports orders straight from Instagram DMs into the dashboard.</li>
+          </ul>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Cloudflare R2</span></div>
+        </article>
+
+        <!-- Fidelis -->
+        <article class="card feature reveal" data-tags="apps">
+          <div class="proj-top">
+            <span class="proj-kind">Lossless music platform</span>
+            <div class="proj-links"><a href="https://github.com/SwayamGPT/Fidelis" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Code</a></div>
+          </div>
+          <h3>Fidelis</h3>
+          <p class="tagline">A local-first player for Android 14+ and Windows that plays your lossless library bit-perfect through a USB DAC.</p>
+          <ul class="points">
+            <li><strong>Direct USB playback verified bit-perfect</strong> on real hardware (24-bit / 96 kHz FLAC to an external DAC).</li>
+            <li>Native <strong>Rust engines</strong> (WASAPI-exclusive audio, torrent) behind a C ABI, called from Kotlin over JNA.</li>
+            <li>Library hub with phone sync, DSP / AutoEQ, DLNA casting, Spotify Connect fallback; every acquired file is decoded and verified first.</li>
+            <li>One shared design system with 8 themes per platform; 15 CI workflows.</li>
+          </ul>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Rust</span><span class="tag">Android</span><span class="tag">Windows</span><span class="tag">JNA</span></div>
         </article>
 
         <!-- devloop -->
@@ -556,14 +639,12 @@
           <h3>devloop</h3>
           <p class="tagline">Four plugins that let Claude Code and Cursor see what their code actually does after it runs.</p>
           <ul class="points">
-            <li><strong>live-api-monitor</strong>: live REST / WebSocket traffic and logs reach the agent, so 500s get fixed without a copy-paste.</li>
-            <li><strong>rag-orchestrator</strong>: inspects real embeddings and scores retrieval against a gold set.</li>
-            <li><strong>ci-autofixer</strong> catches cross-OS CI breakage before a push; <strong>stakeholder-ui</strong> enforces demo-ready frontends.</li>
-            <li>Zero npm dependencies, Node 22+.</li>
+            <li><strong>Self-healing loop</strong>: an MCP server watches API, Socket.IO and log traffic, replays probes after each edit and won't let the agent stop while 500s remain.</li>
+            <li>A <strong>RAG inspector</strong> catches bad vectors and model drift and scores retrieval (hit@k, recall@k, MRR).</li>
+            <li>A CI doctor with ~35 checks gates <code>git push</code>; zero npm dependencies, 23 end-to-end tests.</li>
           </ul>
           <div class="tags"><span class="tag">Node.js</span><span class="tag">MCP</span><span class="tag">Hooks</span><span class="tag">Qdrant</span><span class="tag">MongoDB</span></div>
         </article>
-
         <!-- URL Health Monitor -->
         <article class="card feature reveal" data-tags="ai product">
           <div class="proj-top">
@@ -573,44 +654,48 @@
           <h3>URL Health Monitor</h3>
           <p class="tagline">Concurrent uptime monitoring with LLM incident analysis and natural-language search over history.</p>
           <ul class="points">
-            <li>Async checks with <strong>asyncio + httpx</strong>: total time ≈ the slowest site, not the sum of all.</li>
-            <li>Ask "when did X go down last week and why?" via <strong>RAG on pgvector</strong>.</li>
-            <li>Short-lived JWT + rotating refresh tokens in httpOnly cookies; Redis sliding-window rate limits.</li>
+            <li>Async checks with <strong>asyncio + httpx</strong>: total time is roughly the slowest site, not the sum of all of them.</li>
+            <li>Ask "when did X go down last week and why?" through <strong>RAG on pgvector</strong>.</li>
+            <li>Short-lived JWT + rotating refresh tokens in httpOnly cookies; Redis sliding-window rate limits; Alembic migrations.</li>
           </ul>
           <div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Redis</span><span class="tag">React</span></div>
-        </article>
-
-        <!-- NIFTY50 Scout -->
-        <article class="card feature reveal" data-tags="data ai">
-          <div class="proj-top">
-            <span class="proj-kind">Quant screener</span>
-            <div class="proj-links"><a href="https://github.com/SwayamGPT/NIFTY50-Scout" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Code</a></div>
-          </div>
-          <h3>NIFTY50 Scout</h3>
-          <p class="tagline">Scores NSE stocks 0–100 from trend, momentum, volume, drawdown and MACD rules.</p>
-          <ul class="points">
-            <li>Scans the <strong>whole NIFTY 500 in parallel</strong>, ranks sectors and builds a hit list.</li>
-            <li>Ships with a <strong>backtest</strong> that checks whether higher scores really led to better forward returns.</li>
-            <li>Optional LLM second opinion via OpenRouter; tested with synthetic prices, no network needed.</li>
-          </ul>
-          <div class="tags"><span class="tag">R</span><span class="tag">Shiny</span><span class="tag">testthat</span><span class="tag">OpenRouter</span></div>
         </article>
       </div>
 
       <div class="more-head reveal">More projects</div>
       <div class="grid">
-        <article class="card mini reveal" data-tags="desktop">
+        <article class="card mini reveal" data-tags="data">
+          <a class="mini-link" href="https://github.com/SwayamGPT/NIFTY50-Scout" target="_blank" rel="noopener" aria-label="NIFTY50 Scout on GitHub"></a>
+          <div class="proj-top"><span class="proj-kind">Quant screener</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
+          <h4>NIFTY50 Scout</h4>
+          <p>Scores NSE stocks 0–100 from technical rules, scans the NIFTY 500 in parallel and backtests whether high scores really beat the market.</p>
+          <div class="tags"><span class="tag">R</span><span class="tag">Shiny</span><span class="tag">testthat</span></div>
+        </article>
+        <article class="card mini reveal" data-tags="ai">
+          <div class="proj-top"><span class="proj-kind">Job-search automation</span><span class="private" title="Source is in a private repository"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h4>jobsieve</h4>
+          <p>Scores LinkedIn job-alert emails with plain rules, then a Claude Code skill judges a shortlisted job and tailors a resume from past CVs. Nothing is submitted for you.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Gmail IMAP</span><span class="tag">Claude Code</span></div>
+        </article>
+        <article class="card mini reveal" data-tags="apps">
           <a class="mini-link" href="https://github.com/SwayamGPT/teleprompter" target="_blank" rel="noopener" aria-label="Stealth Teleprompter on GitHub"></a>
           <div class="proj-top"><span class="proj-kind">Electron · Windows</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
           <h4>Stealth Teleprompter</h4>
-          <p>A teleprompter you can see but screen recordings can't, using Windows display-affinity capture exclusion. Global hotkeys, mirror mode, click-through.</p>
+          <p>A teleprompter you can see but screen recordings can't, using Windows capture exclusion. Global hotkeys, mirror mode, click-through.</p>
           <div class="tags"><span class="tag">Electron</span><span class="tag">Win32</span></div>
+        </article>
+        <article class="card mini reveal" data-tags="apps">
+          <a class="mini-link" href="https://github.com/SwayamGPT/playlite" target="_blank" rel="noopener" aria-label="PlayLite on GitHub"></a>
+          <div class="proj-top"><span class="proj-kind">Systems · gaming</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
+          <h4>PlayLite</h4>
+          <p>A PowerShell toolkit that tunes Windows 11 with preview and undo, plus a minimal Linux image that boots straight into Steam.</p>
+          <div class="tags"><span class="tag">PowerShell</span><span class="tag">Linux</span><span class="tag">Proton</span></div>
         </article>
         <article class="card mini reveal" data-tags="ai">
           <a class="mini-link" href="https://github.com/SwayamGPT/AnkiLearn" target="_blank" rel="noopener" aria-label="AnkiLearn on GitHub"></a>
           <div class="proj-top"><span class="proj-kind">Deep learning</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
           <h4>AnkiLearn</h4>
-          <p>A 10.7M-parameter GPT trained from scratch on Tiny Shakespeare. Every piece, from tokenizer to attention, masking and AdamW, is annotated.</p>
+          <p>A 10.7M-parameter GPT trained from scratch, with every piece from tokenizer to attention, masking and AdamW annotated.</p>
           <div class="tags"><span class="tag">PyTorch</span><span class="tag">Transformers</span></div>
         </article>
         <article class="card mini reveal" data-tags="ai">
@@ -620,46 +705,25 @@
           <p>Chat with PDFs, images (OCR) and text. History-aware retrieval over FAISS with a local model and OpenRouter fallback.</p>
           <div class="tags"><span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">Streamlit</span></div>
         </article>
-        <article class="card mini reveal" data-tags="product data">
+        <article class="card mini reveal" data-tags="data">
           <a class="mini-link" href="https://github.com/SwayamGPT/FinAI" target="_blank" rel="noopener" aria-label="FinAI on GitHub"></a>
           <div class="proj-top"><span class="proj-kind">Fintech engine</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
           <h4>FinAI</h4>
           <p>A deterministic, liquidity-aware personal finance engine. Decimal-precise, explainable and designed so it can't give unsafe advice.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">Decimal</span></div>
         </article>
-        <article class="card mini reveal" data-tags="desktop">
-          <a class="mini-link" href="https://github.com/SwayamGPT/tictactoe-global-multiplayer" target="_blank" rel="noopener" aria-label="TicTacToe Global Multiplayer on GitHub"></a>
+        <article class="card mini reveal" data-tags="apps">
+          <a class="mini-link" href="https://github.com/SwayamGPT/tictactoe-global-multiplayer" target="_blank" rel="noopener" aria-label="TicTacToe Multiplayer on GitHub"></a>
           <div class="proj-top"><span class="proj-kind">Networked game</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
           <h4>TicTacToe Multiplayer</h4>
           <p>Client–server tic-tac-toe in modern C++ with a socket server for online matches.</p>
           <div class="tags"><span class="tag">C++17</span><span class="tag">SFML</span><span class="tag">CMake</span></div>
         </article>
         <article class="card mini reveal" data-tags="product">
-          <a class="mini-link" href="https://github.com/SwayamGPT/Solar-Management-App" target="_blank" rel="noopener" aria-label="Solar Manager on GitHub"></a>
-          <div class="proj-top"><span class="proj-kind">IoT dashboard</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
-          <h4>Solar Manager</h4>
-          <p>Raspberry Pi sensors stream voltage, smoke and temperature readings over MQTT to a React monitoring dashboard.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MQTT</span></div>
-        </article>
-        <article class="card mini reveal" data-tags="product">
-          <a class="mini-link" href="https://github.com/SwayamGPT/Flask-auth-python" target="_blank" rel="noopener" aria-label="Flask Auth on GitHub"></a>
-          <div class="proj-top"><span class="proj-kind">Auth</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
-          <h4>Flask JWT Auth</h4>
-          <p>Login with Google OAuth and JWT sessions, with a Flask API behind a React + Tailwind frontend.</p>
-          <div class="tags"><span class="tag">Flask</span><span class="tag">OAuth</span><span class="tag">React</span></div>
-        </article>
-        <article class="card mini reveal" data-tags="data">
-          <a class="mini-link" href="https://github.com/SwayamGPT/Assessment" target="_blank" rel="noopener" aria-label="Python data tasks on GitHub"></a>
-          <div class="proj-top"><span class="proj-kind">Data pipelines</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
-          <h4>API → SQLite toolkit</h4>
-          <p>Idempotent API ingestion, validated CSV imports with case-insensitive dedupe, and charted score analysis.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Matplotlib</span></div>
-        </article>
-        <article class="card mini reveal" data-tags="product">
-          <a class="mini-link" href="https://github.com/SwayamGPT?tab=repositories" target="_blank" rel="noopener" aria-label="All repositories on GitHub"></a>
+          <a class="mini-link" href="https://github.com/SwayamGPT?tab=repositories" target="_blank" rel="noopener" aria-label="Everything else on GitHub"></a>
           <div class="proj-top"><span class="proj-kind">Archive</span><svg class="arrow"><use href="#i-arrow"/></svg></div>
           <h4>Everything else</h4>
-          <p>Activity trackers, a JSP library system, early Hacktoberfest contributions and more experiments on GitHub.</p>
+          <p>An IoT solar dashboard, Flask OAuth auth, a JSP library system, early Hacktoberfest contributions and more on GitHub.</p>
           <div class="tags"><span class="tag">github.com/SwayamGPT</span></div>
         </article>
       </div>
@@ -674,26 +738,43 @@
           <div class="eyebrow">02 — Experience</div>
           <h2 class="sec-title" id="xp-title">Where I've <span class="serif">worked</span></h2>
         </div>
-        <p class="sec-desc">Two promotions in seven months at 1Gen, from data science intern to owning AI systems end to end.</p>
+        <p class="sec-desc">Two promotions in seven months at 1GEN, from data science intern to owning a production agent system end to end.</p>
       </div>
       <div class="xp">
         <div class="xp-company reveal">
-          <div class="co-logo"><img src="assets/1gen-logo.png" alt="1Gen logo" width="38" height="38"></div>
-          <h3>1Gen</h3>
-          <p>Aug 2025 – Oct 2026</p>
+          <div class="co-logo"><img src="assets/1gen-logo.png" alt="1GEN logo" width="38" height="38"></div>
+          <h3>1GEN Social Innovation Labs</h3>
+          <p>Pune, India · Aug 2025 – Oct 2026</p>
+          <p class="co-note">Built <strong>Genie</strong>, the agent system inside <strong>Catalyst</strong>, an AI-native fundraising platform used by US clients, and supported it in production from its March 2026 launch.</p>
         </div>
-        <div class="roles">
-          <div class="role reveal">
-            <div class="role-head"><h4>AI Systems Engineer</h4><time>Mar 2026 – Oct 2026</time></div>
-            <p>Designed and ran production AI systems: agent pipelines, retrieval and evaluation, and the infrastructure that kept them reliable.</p>
+        <div class="xp-main">
+          <div class="impact reveal" role="list">
+            <div class="impact-cell" role="listitem"><div class="impact-num">5 · 41</div><div class="impact-label">agents · tools across 8 domains</div></div>
+            <div class="impact-cell" role="listitem"><div class="impact-num">+41%</div><div class="impact-label">tool-calling accuracy</div></div>
+            <div class="impact-cell" role="listitem"><div class="impact-num">~60%</div><div class="impact-label">less embedding compute</div></div>
+            <div class="impact-cell" role="listitem"><div class="impact-num">0</div><div class="impact-label">downtime blue-green releases</div></div>
           </div>
-          <div class="role reveal">
-            <div class="role-head"><h4>AI Engineer</h4><time>Jan 2026 – Mar 2026</time></div>
-            <p>Built LLM-powered features and RAG workflows, taking them from prototype to shipped.</p>
-          </div>
-          <div class="role reveal">
-            <div class="role-head"><h4>Data Scientist Intern</h4><time>Aug 2025 – Dec 2025</time></div>
-            <p>Data analysis, modelling and dashboards supporting product and business decisions.</p>
+          <div class="roles">
+            <div class="role current reveal">
+              <div class="role-head"><h4>AI Systems Engineer <span class="org">· AI Engineer</span></h4><time>Jan 2026 – Oct 2026</time></div>
+              <ul class="points">
+                <li><strong>Genie:</strong> 5 autonomous agents and 41 tools automating fundraising outreach (email, Slack, social), grant research and drafting, support and campaign media. FastAPI, Pydantic-AI and Gemini, exposed over <strong>MCP and A2A</strong>.</li>
+                <li><strong>Safe automation:</strong> a deterministic ALLOW / APPROVAL / BLOCK policy layer, so money-moving actions are decided by rules or a human, never by the model alone; approval queues, audit trail and kill switch.</li>
+                <li><strong>Failure handling:</strong> tiered 20 s / 60 s timeouts with an ambiguous-write guard against duplicate actions; loop bounds, repeat guards and per-agent timeouts stop runaway agents.</li>
+                <li><strong>Evals as a release gate:</strong> fail-closed CI evals (golden tasks, tool-calling accuracy, approval paths, Recall@k, fault injection) block a release when quality drops.</li>
+                <li><strong>Grounded RAG:</strong> a LangGraph agent on pgvector (HNSW, bge embeddings + reranker) answers only when retrieval similarity <em>and</em> an LLM judge pass, otherwise it escalates to a human.</li>
+                <li><strong>ML & media pipelines:</strong> an XGBoost scoring model that retrains itself when new labels cross a threshold (MLflow), and event-driven campaign media generation served from S3 / CloudFront.</li>
+                <li><strong>Reliability:</strong> per-request token, cost and p95 telemetry, circuit breakers, multi-provider fallback; moved real-time messaging from Socket.IO to SSE across 4 codebases; JWT, RBAC, HMAC and tenant isolation.</li>
+              </ul>
+            </div>
+            <div class="role reveal">
+              <div class="role-head"><h4>Data Scientist Intern</h4><time>Aug 2025 – Dec 2025</time></div>
+              <ul class="points">
+                <li>Raised <strong>tool-calling accuracy by 41%</strong> and lowered LLM cost with an intent classifier that routes each request to an intent-specific prompt.</li>
+                <li>Cut per-request <strong>embedding computation by ~60%</strong> in a RAG document chatbot by sharing embedding storage across Gunicorn workers.</li>
+                <li>Replaced two manual team processes with a real-time monitoring dashboard and geolocation-based attendance checks.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -708,29 +789,31 @@
           <div class="eyebrow">03 — Stack</div>
           <h2 class="sec-title" id="stack-title">Tools I <span class="serif">reach for</span></h2>
         </div>
-        <p class="sec-desc">Picked for the job rather than by habit. Most of it shows up in the repos above.</p>
+        <p class="sec-desc">Used in production at 1GEN or in the projects above.</p>
       </div>
       <div class="stack">
         <div class="card stack-col reveal">
           <h4>AI / ML</h4>
           <ul>
-            <li>LangChain <span>RAG</span></li>
-            <li>PyTorch <span>training</span></li>
-            <li>MCP · A2A <span>agents</span></li>
-            <li>Ollama · vLLM <span>local</span></li>
-            <li>OpenRouter <span>hosted</span></li>
-            <li>FAISS · pgvector <span>vectors</span></li>
+            <li>LangGraph · LangChain <span>agents</span></li>
+            <li>Pydantic-AI <span>agents</span></li>
+            <li>MCP · A2A <span>protocols</span></li>
+            <li>Gemini · Vertex AI <span>LLMs</span></li>
+            <li>pgvector · Neo4j <span>retrieval</span></li>
+            <li>bge · rerankers <span>RAG</span></li>
+            <li>XGBoost · PyTorch <span>ML</span></li>
           </ul>
         </div>
         <div class="card stack-col reveal">
           <h4>Backend</h4>
           <ul>
-            <li>Python <span>FastAPI · Flask</span></li>
-            <li>Go <span>sync server</span></li>
-            <li>Node.js <span>tooling</span></li>
-            <li>PostgreSQL <span>async</span></li>
-            <li>SQLite · MongoDB</li>
-            <li>Redis <span>rate limits</span></li>
+            <li>Python <span>async · OOP</span></li>
+            <li>FastAPI · Flask</li>
+            <li>Pydantic · SQLAlchemy</li>
+            <li>PostgreSQL <span>primary</span></li>
+            <li>MongoDB · Redis</li>
+            <li>Go · Node.js</li>
+            <li>SSE · webhooks <span>real-time</span></li>
           </ul>
         </div>
         <div class="card stack-col reveal">
@@ -739,20 +822,22 @@
             <li>React <span>Vite</span></li>
             <li>TypeScript</li>
             <li>Tailwind CSS</li>
-            <li>Tauri <span>desktop</span></li>
+            <li>Tauri · Rust <span>desktop</span></li>
+            <li>Kotlin <span>Android</span></li>
             <li>Electron <span>desktop</span></li>
             <li>Streamlit · Shiny</li>
           </ul>
         </div>
         <div class="card stack-col reveal">
-          <h4>Infra & data</h4>
+          <h4>Infra & quality</h4>
           <ul>
-            <li>Docker <span>compose</span></li>
-            <li>GitHub Actions <span>CI</span></li>
-            <li>Alembic <span>migrations</span></li>
-            <li>R <span>quant</span></li>
+            <li>Docker · Podman</li>
+            <li>Jenkins · GitHub Actions</li>
+            <li>AWS <span>S3 · CloudFront</span></li>
+            <li>GCP <span>Vertex AI</span></li>
+            <li>HAProxy <span>blue-green</span></li>
+            <li>MLflow <span>retraining</span></li>
             <li>Playwright · pytest</li>
-            <li>MQTT · Raspberry Pi</li>
           </ul>
         </div>
       </div>
@@ -770,8 +855,8 @@
       </div>
       <div class="about">
         <div class="card about-main reveal">
-          <p>I'm <strong>Swayam</strong>, an AI Systems Engineer. Most recently I spent 14 months at 1Gen, going from data science intern to AI Systems Engineer. I like the space where models meet messy reality: agents that have to prove their code works, retrieval that has to be measured instead of eyeballed, and software for shop counters where a frozen screen means a lost sale.</p>
-          <p>Most of what I build starts as "this should exist" and ends as something people can install. I write READMEs that explain the <em>why</em>, test with synthetic data so things run anywhere, and prefer deterministic logic wherever an LLM isn't needed.</p>
+          <p>I'm <strong>Swayam</strong>, an AI engineer in Pune. I spent 14 months at 1GEN, going from data science intern to AI Systems Engineer and building a production multi-agent system for a platform used by US clients.</p>
+          <p>I like the space where models meet messy reality: agents that have to prove their code works, retrieval that is measured instead of eyeballed, money-moving actions that need a rule or a human, and software for shop counters where a frozen screen means a lost sale. I prefer deterministic logic wherever an LLM isn't needed, and I build with Claude Code and Cursor every day while checking what they produce.</p>
           <p>Outside work I'm involved with the <strong>Vrikshit Foundation</strong>, using tech for social impact, and I spend downtime on competitive FPS and strategy games or a lo-fi / alt-rock playlist.</p>
         </div>
         <div class="about-side">
@@ -782,9 +867,9 @@
           </div>
           <div class="card info reveal">
             <h4>Currently exploring</h4>
-            <div class="info-row"><span>Agent-to-agent protocols</span><span>A2A</span></div>
-            <div class="info-row"><span>Retrieval evaluation</span><span>gold sets</span></div>
-            <div class="info-row"><span>System design at scale</span><span>reading</span></div>
+            <div class="info-row"><span>Agent evals & guardrails</span><span>release gates</span></div>
+            <div class="info-row"><span>Graph RAG</span><span>Neo4j</span></div>
+            <div class="info-row"><span>Bit-perfect audio</span><span>Rust · Android</span></div>
           </div>
         </div>
       </div>
@@ -929,13 +1014,13 @@
     { group: 'Sections', label: 'About', icon: 'i-hash', run: go('about') },
     { group: 'Sections', label: 'Contact', icon: 'i-hash', run: go('contact') },
     { group: 'Projects', label: 'AutoCode', hint: 'agent', icon: 'i-box', run: open(GH + 'AutoCode') },
+    { group: 'Projects', label: 'DemandOS (live demo)', hint: 'agents', icon: 'i-globe', run: open('https://demandos.up.railway.app/') },
     { group: 'Projects', label: 'Hisaab ERP', hint: 'product', icon: 'i-box', run: open(GH + 'Hisaab-ERP') },
+    { group: 'Projects', label: 'Twisted Bliss (live store)', hint: 'e-commerce', icon: 'i-globe', run: open('https://twistedbliss.in') },
+    { group: 'Projects', label: 'Fidelis', hint: 'audio', icon: 'i-box', run: open(GH + 'Fidelis') },
     { group: 'Projects', label: 'devloop', hint: 'plugins', icon: 'i-box', run: open(GH + 'devloop') },
     { group: 'Projects', label: 'URL Health Monitor', hint: 'full-stack', icon: 'i-box', run: open(GH + 'url-health-monitor') },
     { group: 'Projects', label: 'NIFTY50 Scout', hint: 'quant', icon: 'i-box', run: open(GH + 'NIFTY50-Scout') },
-    { group: 'Projects', label: 'Stealth Teleprompter', hint: 'desktop', icon: 'i-box', run: open(GH + 'teleprompter') },
-    { group: 'Projects', label: 'AnkiLearn GPT', hint: 'ml', icon: 'i-box', run: open(GH + 'AnkiLearn') },
-    { group: 'Projects', label: 'PDF RAG Chatbot', hint: 'rag', icon: 'i-box', run: open(GH + 'pdf-rag-chatbot') },
     { group: 'Links', label: 'GitHub profile', icon: 'i-github', run: open('https://github.com/SwayamGPT') },
     { group: 'Links', label: 'LinkedIn', icon: 'i-linkedin', run: open('https://www.linkedin.com/in/swayam-gupta-1781b7265/') },
     { group: 'Links', label: 'Send an email', icon: 'i-mail', run: function () { window.location.href = 'mailto:swayam7577@gmail.com'; } },

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DemandOS case study · Swayam Gupta</title>
+<meta name="description" content="Case study: how DemandOS turns a campaign brief into researched, qualified prospects and human-approved emails with six LangGraph agents, enforced provenance and an approval gate.">
+<meta name="author" content="Swayam Gupta">
+<link rel="canonical" href="https://swayamgpt.github.io/work/demandos.html">
+<meta property="og:title" content="DemandOS: case study by Swayam Gupta">
+<meta property="og:description" content="Case study: how DemandOS turns a campaign brief into researched, qualified prospects and human-approved emails with six LangGraph agents, enforced provenance and an approval gate.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://swayamgpt.github.io/work/demandos.html">
+<meta property="og:image" content="https://swayamgpt.github.io/assets/og-demandos.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://swayamgpt.github.io/assets/og-demandos.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2334d3a6'%3ESG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="../assets/case.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+</svg>
+<div class="bg-grid" aria-hidden="true"></div>
+<nav class="top" aria-label="Case study">
+  <div class="wrap top-inner">
+    <a class="back" href="../#work"><svg><use href="#i-arrow"/></svg>All work</a>
+    <div class="top-right">
+      <a href="../#contact">Contact</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle theme"><svg class="i-moon"><use href="#i-moon"/></svg><svg class="i-sun"><use href="#i-sun"/></svg></button>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Case study · Agentic B2B outreach</div>
+      <h1>DemandOS: agents that <span class="serif">cite their sources</span></h1>
+      <p class="lede">Six LangChain agents on a LangGraph graph turn a campaign brief into researched, qualified prospects and personalised emails. Every fact is traceable to a page the agent actually read, and no email leaves without a human approving the exact text.</p>
+      <div class="links"><a class="btn primary" href="https://demandos.up.railway.app/" target="_blank" rel="noopener"><svg><use href="#i-globe"/></svg>Open live app</a><span class="badge"><svg><use href="#i-lock"/></svg>Source in a private repo</span></div>
+      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Solo: design, backend, frontend, deploy</dd></div><div class="fact"><dt>Type</dt><dd>Full-stack agentic product</dd></div><div class="fact"><dt>Core stack</dt><dd>LangGraph · MCP · FastAPI · Postgres</dd></div><div class="fact"><dt>Frontend</dt><dd>React · TypeScript · Tailwind</dd></div></dl>
+      <nav class="toc" aria-label="Sections"><a href="#problem">Problem</a><a href="#build">What I built</a><a href="#decisions">Key decisions</a><a href="#quality">How I know it works</a><a href="#learned">Trade-offs & lessons</a></nav>
+    </header>
+    <section class="cs" id="problem" aria-labelledby="problem-h">
+      <div class="num">01</div>
+      <h2 id="problem-h">The problem</h2>
+      <p>Outbound sales research is slow by hand and dangerous when automated naively. An LLM asked to "research this company and write an email" will invent a funding round, misname a VP, or quote a page it never opened, and then send it from your real mailbox.</p>
+      <p>I wanted to see how far agents could go <strong>if every claim had to be provable</strong> and every send had to be approved: real web data in, nothing invented out, and a human in charge of anything that leaves the building.</p>
+    </section>
+    <section class="cs" id="build" aria-labelledby="build-h">
+      <div class="num">02</div>
+      <h2 id="build-h">What I built</h2>
+      <p>A campaign brief (who you sell to, what you sell) goes through a LangGraph <strong>map/reduce graph</strong>. Discovery finds candidate companies through live web search; the graph then fans out one subgraph per company, where agents research the company's own site and third-party news, find decision-makers, score the fit and draft a personalised email.</p>
+      <div class="flow" role="img" aria-label="Campaign brief goes to a discovery agent, then fans out one subgraph per company with research, enrichment, qualification and personalization agents, then a planning agent, then a human approval gate, then Gmail sending.">
+        <div class="flow-row"><span class="node ">brief</span><span class="arr">→</span><span class="node hi">discover</span><span class="arr">→</span><span class="node ">prepare accounts</span></div>
+        <div class="group"><div class="group-label">fan-out · one subgraph per company · Postgres checkpoints</div><span class="node hi">research</span><span class="arr">→</span><span class="node hi">enrichment</span><span class="arr">→</span><span class="node hi">qualification</span><span class="arr">→</span><span class="node hi">personalization</span></div>
+        <div class="flow-row"><span class="node hi">plan</span><span class="arr">→</span><span class="node ">13 checks</span><span class="arr">→</span><span class="node gate">human approval · SHA-256</span><span class="arr">→</span><span class="node ">Gmail send</span><span class="arr">→</span><span class="node ">replies · bounces</span></div>
+      </div>
+      <p class="caption">Green: the six LangChain agents. Every agent reaches its tools through DemandOS's own MCP server.</p>
+      <ul class="list"><li><strong>Real data plane:</strong> Tavily search, optional Hunter contacts, and an SSRF-safe page fetcher that only reaches public IPs, re-checks every redirect and respects robots.txt.</li><li><strong>Reliable orchestration:</strong> retry policies, Postgres checkpoints, resume of failed branches, heartbeats with stale-run recovery and an exact cap on LLM calls per run.</li><li><strong>Model fallback:</strong> Bedrock, Gemini, Groq, OpenRouter and OpenAI in a configurable order, with cooldowns for providers that are out of quota.</li><li><strong>Real sending:</strong> Gmail OAuth (PKCE, encrypted refresh token), one-click unsubscribe, a suppression list, and replies and bounces read from thread headers only.</li><li><strong>Product around it:</strong> workspaces with admin / member / viewer roles, an approval inbox with keyboard shortcuts, a ⌘K copilot that proposes actions for you to confirm, and live agent activity over SSE.</li></ul>
+    </section>
+    <section class="cs" id="decisions" aria-labelledby="decisions-h">
+      <div class="num">03</div>
+      <h2 id="decisions-h">Key decisions</h2><div class="decisions"><article class="decision"><h3><span>01</span>Provenance is enforced by the database, not by the prompt</h3><p>A fact is only accepted if its snippet is verbatim on a page fetched in the same agent run. Agents hand each other IDs, not text, and composite foreign keys mean Postgres refuses to store a citation that crosses accounts.</p><p class="why">Prompts can be ignored; constraints can't. Any email can be traced back to the exact source lines it relies on.</p></article><article class="decision"><h3><span>02</span>The model never produces the score</h3><p>Qualification is a deterministic, weighted function in code. Each criterion carries evidence IDs, and evidence strength (first- or third-party, recency, corroboration) is derived by code. The model writes the explanation, not the number.</p><p class="why">A sales team can ask "why is this a tier-A account?" and get an answer that is the same every time.</p></article><article class="decision"><h3><span>03</span>Tools go through MCP, even in-process</h3><p>Every tool lives behind DemandOS's own MCP server. A scope guard overwrites any company or account ID the model supplies, logs every call, enforces the run's spend budget, and the whole tool surface is read-only: there is no send or approve tool at all.</p><p class="why">Security sits at the boundary instead of trusting the model. It costs about 30 ms per call, which is measured and shown in the UI.</p></article><article class="decision"><h3><span>04</span>Approval binds to the exact payload</h3><p>Approval is a state machine enforced in the service layer and by a Postgres trigger. The approved email is SHA-256 fingerprinted and the sender checks the hash; human edits are re-validated, and approving a failing draft requires an audited override.</p><p class="why">What you approved is exactly what gets sent, and every override leaves a trail.</p></article><article class="decision"><h3><span>05</span>Untrusted text is screened before agents read it</h3><p>Web pages, news and search results pass a prompt-injection screen: instruction-like sentences are removed, hidden text is stripped, and content is wrapped as untrusted data. Facts are still matched against the original page.</p><p class="why">The agents read the open web, so the open web must not be able to give them orders.</p></article></div>
+    </section>
+    <section class="cs" id="quality" aria-labelledby="quality-h">
+      <div class="num">04</div>
+      <h2 id="quality-h">How I know it works</h2>
+      <p>Tests never call real providers. Model doubles and an offline fixture web (company sites, robots.txt, news) make every run reproducible, and the same evaluations run in CI.</p>
+      <div class="stats"><div class="stat"><b>241</b><span>automated tests, incl. DB-level attack tests</span></div><div class="stat"><b>190 / 190</b><span>facts verified verbatim on the cited page</span></div><div class="stat"><b>0</b><span>hallucinated names or numbers in drafts</span></div><div class="stat"><b>0.94</b><span>qualification precision vs. golden labels</span></div><div class="stat"><b>0.79</b><span>qualification recall</span></div><div class="stat"><b>13</b><span>deterministic checks on every email</span></div></div>
+      <p class="note">Evaluation figures are from the offline fixture suite with model doubles, not from live campaigns.</p>
+    </section>
+    <section class="cs" id="learned" aria-labelledby="learned-h">
+      <div class="num">05</div>
+      <h2 id="learned-h">Trade-offs &amp; lessons</h2><ul class="list"><li><strong>Frameworks for plumbing, code for guarantees.</strong> LangGraph runs the graph; dependency gating, the call cap, provenance, the scope guard and the approval gate are plain code with tests. Swapping the framework would change the plumbing, not the rules.</li><li><strong>Fewer agents, more guarantees.</strong> Six agents with hard checks beat a larger swarm with soft ones.</li><li><strong>Honest metrics only.</strong> Gmail offers no open or click tracking, so results show sends, replies, bounces and unsubscribes, nothing invented. Email addresses are labelled published, pattern or guessed so the reviewer knows how much to trust each one.</li><li><strong>Free tiers need engineering too.</strong> Per-provider pacing, cooldowns from "try again in…" errors and spend caps keep runs alive on free quotas.</li></ul>
+    </section>
+    <div class="next">
+      <a href="../#work"><small>Back</small><div>All projects</div></a>
+      <a href="autocode.html"><small>Next case study</small><div>AutoCode →</div></a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><span>© 2026 Swayam Gupta</span><span><a href="https://github.com/SwayamGPT">GitHub</a> · <a href="https://www.linkedin.com/in/swayam-gupta-1781b7265/">LinkedIn</a> · <a href="mailto:swayam7577@gmail.com">Email</a></span></div></footer>
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var r=document.documentElement, cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+  var n=cur==='light'?'dark':'light'; r.setAttribute('data-theme',n); try{localStorage.setItem('theme',n);}catch(e){}
+});
+</script>
+</body>
+</html>

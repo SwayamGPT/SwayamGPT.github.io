@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoCode case study · Swayam Gupta</title>
+<meta name="description" content="Case study: AutoCode, a self-verifying multi-agent code generator that plans, builds, tests, reviews and patches code across ten quality dimensions on local or hosted models.">
+<meta name="author" content="Swayam Gupta">
+<link rel="canonical" href="https://swayamgpt.github.io/work/autocode.html">
+<meta property="og:title" content="AutoCode: case study by Swayam Gupta">
+<meta property="og:description" content="Case study: AutoCode, a self-verifying multi-agent code generator that plans, builds, tests, reviews and patches code across ten quality dimensions on local or hosted models.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://swayamgpt.github.io/work/autocode.html">
+<meta property="og:image" content="https://swayamgpt.github.io/assets/og-autocode.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://swayamgpt.github.io/assets/og-autocode.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2334d3a6'%3ESG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="../assets/case.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+</svg>
+<div class="bg-grid" aria-hidden="true"></div>
+<nav class="top" aria-label="Case study">
+  <div class="wrap top-inner">
+    <a class="back" href="../#work"><svg><use href="#i-arrow"/></svg>All work</a>
+    <div class="top-right">
+      <a href="../#contact">Contact</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle theme"><svg class="i-moon"><use href="#i-moon"/></svg><svg class="i-sun"><use href="#i-sun"/></svg></button>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Case study · Multi-agent coding</div>
+      <h1>AutoCode: a coding agent that <span class="serif">checks its own work</span></h1>
+      <p class="lede">Give it a requirement or an existing project. AutoCode plans, writes, tests, reviews and patches the code in a closed loop until ten independent reviewers are satisfied, and it learns from every run without fine-tuning a model.</p>
+      <div class="links"><a class="btn primary" href="https://github.com/SwayamGPT/AutoCode" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>View the code</a></div>
+      <dl class="facts"><div class="fact"><dt>Role</dt><dd>Solo: architecture to desktop packaging</dd></div><div class="fact"><dt>Type</dt><dd>Developer tool · desktop app</dd></div><div class="fact"><dt>Core stack</dt><dd>Python · LangGraph · pgvector</dd></div><div class="fact"><dt>Interfaces</dt><dd>Desktop · CLI · MCP · A2A</dd></div></dl>
+      <nav class="toc" aria-label="Sections"><a href="#problem">Problem</a><a href="#build">What I built</a><a href="#decisions">Key decisions</a><a href="#quality">How I know it works</a><a href="#learned">Trade-offs & lessons</a></nav>
+    </header>
+    <section class="cs" id="problem" aria-labelledby="problem-h">
+      <div class="num">01</div>
+      <h2 id="problem-h">The problem</h2>
+      <p>Most code generators stop at "it compiles". The output looks right, but nobody ran the tests, thought about security, or checked what happens under load, so a human has to review everything from scratch.</p>
+      <p>I wanted a generator that <strong>does the reviewing itself</strong>: one that runs the code, gets critiqued from several angles, fixes what's wrong and only stops when the evidence says it's good, while running on a laptop with local models.</p>
+    </section>
+    <section class="cs" id="build" aria-labelledby="build-h">
+      <div class="num">02</div>
+      <h2 id="build-h">What I built</h2>
+      <p>Every run plans, builds and checks the code along <strong>ten quality dimensions</strong>: business logic, security, UI/UX, performance, reliability, maintainability, scalability, data management, testing and observability. Each dimension writes its own plan with acceptance checks, makes its own changes, and later reviews the code against that plan.</p>
+      <div class="flow" role="img" aria-label="Pipeline: recall lessons, gather context, plan, build, implement per dimension, verify with tests, fix if failing, review by ten dimension reviewers, patch and loop until passing, then finish and learn.">
+        <div class="flow-row"><span class="node ">recall</span><span class="arr">→</span><span class="node ">context · MCP</span><span class="arr">→</span><span class="node hi">plan</span><span class="arr">→</span><span class="node hi">build</span><span class="arr">→</span><span class="node hi">implement × 10</span></div>
+        <div class="group"><div class="group-label">loop until every reviewer passes or the round limit</div><span class="node gate">verify · tests</span><span class="arr">→</span><span class="node ">fix</span><span class="arr">→</span><span class="node hi">review × 10</span><span class="arr">→</span><span class="node ">patch · git apply</span><span class="arr">→</span><span class="arr">↺ verify</span></div>
+        <div class="flow-row"><span class="node ">finish</span><span class="arr">→</span><span class="node hi">learn · lessons + strategy</span></div>
+      </div>
+      <p class="caption">A LangGraph <code>StateGraph</code>; every transition streams live to the desktop app.</p>
+      <ul class="list"><li><strong>Validator first:</strong> the plan's test command runs before every review round, so reviewers see real failures, and a fixer agent repairs failing tests before review.</li><li><strong>Patch, don't regenerate:</strong> reviewers propose unified diffs applied with <code>git apply</code>; patches that fail are fed back into memory.</li><li><strong>Best version wins:</strong> if the round limit hits, it returns the best reviewed version (passing, then verified, then highest score), not just the last one.</li><li><strong>Any model, per step:</strong> Ollama, LM Studio, vLLM, OpenAI, Anthropic, Gemini, Groq, OpenRouter and more, mixed per role, e.g. a strong hosted planner with fast local reviewers.</li><li><strong>Agent mode:</strong> a Claude Code-style tool loop over files, shell, git and GitHub, where commits, pushes and shell commands wait for your Allow.</li></ul>
+    </section>
+    <section class="cs" id="decisions" aria-labelledby="decisions-h">
+      <div class="num">03</div>
+      <h2 id="decisions-h">Key decisions</h2><div class="decisions"><article class="decision"><h3><span>01</span>Ten reviewers instead of one "is this good?" prompt</h3><p>Each dimension scores the code against its own acceptance checks and weighted criteria, in parallel. A dimension that doesn't apply (data management for a CLI with no storage) says so with a reason.</p><p class="why">One generic critic misses things; ten narrow ones disagree in useful ways and point at specific fixes.</p></article><article class="decision"><h3><span>02</span>Learning without fine-tuning</h3><p>After each run a critic writes concrete lessons, embedded and stored in pgvector and recalled into future prompts. Each dimension also picks a strategy (focused, thorough, test-first) by Thompson sampling, rewarded by its final review score.</p><p class="why">It gets better with use on any model, local or hosted, and you can see, search and delete what it learned.</p></article><article class="decision"><h3><span>03</span>LangGraph for control flow, no LangChain</h3><p>The pipeline is a LangGraph state machine (fix branch, review/patch loop, round limit). The model layer is my own: JSON mode, retries, per-call metrics and cancellation across providers.</p><p class="why">Adding LangChain's model wrappers would have meant more dependencies for no new capability.</p></article><article class="decision"><h3><span>04</span>Interoperable by default</h3><p>AutoCode runs as an MCP server (Claude Code or Cursor can call <code>generate_code</code> and <code>review_code</code>), as an MCP client for context, and as an A2A v1.0 agent. Other A2A agents can join as extra reviewers; review-only tasks never call peers, so two instances can't loop.</p><p class="why">A coding agent is more useful as a component other agents can delegate to than as a silo.</p></article><article class="decision"><h3><span>05</span>Safe defaults for a tool that runs code</h3><p>The server binds to localhost and rejects cross-origin writes and foreign Host headers; patch and write paths are confined to the project folder; remote requests can't change providers or keys.</p><p class="why">It executes model-written commands on your machine, so the blast radius has to be small by design.</p></article></div>
+    </section>
+    <section class="cs" id="quality" aria-labelledby="quality-h">
+      <div class="num">04</div>
+      <h2 id="quality-h">How I know it works</h2>
+      <p>The test suite uses a scripted fake LLM, so it runs without Ollama and gives the same result every time.</p>
+      <div class="stats"><div class="stat"><b>77</b><span>tests: pipeline, MCP, A2A, HTTP API</span></div><div class="stat"><b>10</b><span>reviewers scoring every round</span></div><div class="stat"><b>2</b><span>Python versions in CI (3.11, 3.13)</span></div></div>
+      <p>CI runs ruff and pytest against a real pgvector Postgres service, then the UI typecheck, tests and build. The desktop app is packaged with PyInstaller into a native window on macOS, Windows and Linux.</p>
+    </section>
+    <section class="cs" id="learned" aria-labelledby="learned-h">
+      <div class="num">05</div>
+      <h2 id="learned-h">Trade-offs &amp; lessons</h2><ul class="list"><li><strong>Quality costs calls.</strong> A full run is about 21 model calls before review, plus 10 per round. Fast mode trades depth for speed on slow hardware, and the UI shows calls and tokens live so the cost is never hidden.</li><li><strong>Running tests means running code.</strong> The validator executes the model's test command locally; the docs say so plainly and Docker is the recommended isolation.</li><li><strong>Graceful degradation matters.</strong> No Postgres? Memory falls back to SQLite. No embedding model? Keyword hashing. A failed planning call falls back to the dimension's checklist so the run continues.</li></ul>
+    </section>
+    <div class="next">
+      <a href="../#work"><small>Back</small><div>All projects</div></a>
+      <a href="demandos.html"><small>Next case study</small><div>DemandOS →</div></a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><span>© 2026 Swayam Gupta</span><span><a href="https://github.com/SwayamGPT">GitHub</a> · <a href="https://www.linkedin.com/in/swayam-gupta-1781b7265/">LinkedIn</a> · <a href="mailto:swayam7577@gmail.com">Email</a></span></div></footer>
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var r=document.documentElement, cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
+  var n=cur==='light'?'dark':'light'; r.setAttribute('data-theme',n); try{localStorage.setItem('theme',n);}catch(e){}
+});
+</script>
+</body>
+</html>
